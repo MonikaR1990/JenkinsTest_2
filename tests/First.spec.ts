@@ -5,4 +5,5 @@ test('Google Title Test', async ({ page }) => {
 
   // Expect a title "to contain" a substring.
   await expect(page).toHaveTitle('Google');
+  await expect(page).toHaveURL('https://www.google.com/')
 });
